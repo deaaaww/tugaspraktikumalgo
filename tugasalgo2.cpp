@@ -1,6 +1,18 @@
 #include<iostream>
 using namespace std;
 
+void bubbleSort(string nama[], int n) {
+	for (int i = 0; i < n - 1; i++) {
+      for (int j = 0; j < n - 1 - i; j++) {
+         if (nama[j] > nama[j + 1]) {
+            string temp = nama[j + 1];
+            nama[j + 1] = nama[j];
+            nama[j] = temp;
+         }
+      }
+   }
+}
+
 void quick_sort(string array[], int awal, int akhir) {
 	int low = awal, high = akhir;
 	string pivot = array[(awal + akhir) / 2];
@@ -43,17 +55,9 @@ int main() {
         name[i] = nama[i];
     }
 	
-	for (int i = 0; i < n - 1; i++) {
-      for (int j = 0; j < n - 1 - i; j++) {
-         if (nama[j] > nama[j + 1]) {
-            string temp = nama[j + 1];
-            nama[j + 1] = nama[j];
-            nama[j] = temp;
-         }
-      }
-   }
-   
-cout << "\nData setelah Bubble Sort (Ascending): "<<endl;
+	
+    bubbleSort(nama,n);
+	cout << "\nData setelah Bubble Sort (Ascending): "<<endl;
     for (int i = 0; i < n; i++) {
         cout << nama[i] << endl;
     }
