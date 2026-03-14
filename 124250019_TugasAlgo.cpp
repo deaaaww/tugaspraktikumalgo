@@ -311,7 +311,11 @@ void searchingBinary()
 }
 
 void tambahData()
-{   
+{  
+	if(n >= 150){
+        cout << "Data sudah penuh!\n";
+        return;
+    }
     cout <<"Input Judul : ";
     cin.getline(data[n].judul, 150);
     cout <<"Input Harga : ";
