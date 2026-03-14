@@ -61,7 +61,7 @@ int main()
 				}
 				
 				cout << "+========================================================================+\n";
-				cout << "[!] Katalog berhsil diurutkan berdasarkan Rating Tertinggi.\n";
+				cout << "[!] Katalog berhasil diurutkan berdasarkan Rating Tertinggi.\n";
 				}  
 			} 
 		 else if (pilihan == 3) 
@@ -291,7 +291,7 @@ void searchingBinary()
         int hasil = strcmp(data[tengah].judul, cari);
         if (hasil == 0)
         {
-            cout << "\n[ FOUND ]:" << data[tengah].judul << "\n";
+            cout << "\n[ FOUND ]:" << data[tengah].judul << " (" << data[tengah].tahun << ")\n";
             found = true;
         }
         else if (hasil > 0)
